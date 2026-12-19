@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "michael-steshenko.yabloko-bar",
+  "name": "Yabloko",
+  "version": "1.0.0",
+  "author": "Michael Steshenko",
+  "license": "MIT",
+  "description": "Apple Music bar widget for Yabloko (favorite, suggest less, and playback controls)",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Yabloko",
+    "description": "Apple Music favorite, suggest less, and playback controls for Yabloko",
+    "category": "Media",
+    "allowMultiple": false
+  }
+}
